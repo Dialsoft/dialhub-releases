@@ -1,5 +1,15 @@
 # Open Linking hub: release notes
 
+## v0.4.1 (2026-12-27) Registered station numbers
+> People who registered a station number at dialsoft.com join with their activation code.
+
+- New: **Registered STS stations** under Settings lets them in, with or without your approval.
+- New: each number is tied to one computer. A second one with the same number is refused, and you see it in the log.
+- New: a new activation code moves a number to another computer and shuts out the old one.
+- New: blocked registrations are cut off within an hour. If the registration site is down, nothing changes.
+- New: an STS that doesn't use its registered number can't pass anything, and its owner is told why.
+- New: a registered station finds the hub again by itself when the hub's address changes.
+
 ## v0.3.1 (2026-12-27) Join somebody else's hub
 > Two people with an STS can link over the internet: one runs the hub, the other pastes a link code.
 

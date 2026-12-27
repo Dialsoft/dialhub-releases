@@ -1,32 +1,36 @@
 # Open Linking Hub downloads
 
 Links an original STS (Synergy Teleconferencing System) with others over the internet. Works with
-[DIALSTS](https://github.com/Dialsoft/dialsts-releases/releases/latest), which runs STS on Windows.
+[DIALSTS](https://dialsoft.com/dialsts/), which runs STS on Windows.
 
-**[Download the setup program, version 0.3.1](https://github.com/Dialsoft/dialhub-releases/raw/main/DIALHUB-Setup-0.3.1.exe)**
+**[Download the setup program, version 0.4.1](https://github.com/Dialsoft/dialhub-releases/raw/main/DIALHUB-Setup-0.4.1.exe)**
 | [Manual (PDF)](DIALHUB-Manual.pdf) | [Release notes](RELEASE_NOTES.md)
 
 **This is a test version.** It has linked test copies between two computers. Nobody outside the project has reviewed
 its security yet. For Windows 10 and 11, 64-bit. It is not signed, so Windows may ask before it runs: choose
 **More info**, then **Run anyway**.
 
-SHA-256 of the setup program: `0e0572e9f03c942b7a23ecfef88ff25c1031c2bfab94c227428e0b1bdfbc41e6`
+SHA-256 of the setup program: `03620cea659c916e6b8d957f81aabc118b167d4b4523fd263db57186e949fde8`
 
-## Link your STS to somebody's hub
+## Link your STS
 
-You need a **link code** and a **station number** from the hub's operator. You don't open anything on your router, and
-nobody can connect to your computer.
+You don't open anything on your router, and nobody can connect to your computer.
 
-1. Install **DIALSTS** and choose your station number there, if it asks.
-2. In DIALSTS, open **Settings** and turn on the **link port**.
+1. Register at [dialsoft.com/dialsts](https://dialsoft.com/dialsts/): pick your station number, and get your
+   **activation code** and DIALSTS.
+2. Install **DIALSTS** and enter the activation code there. Then turn on the **link port** under **Settings**.
 3. Install the **Open Linking Hub** from the link above. Its control panel opens in your browser. Make your account;
    it stays on your computer.
-4. Choose **Use the code**, paste your link code, and choose **Link it**. Leave the other fields as they are.
+4. Choose **Use the code**, paste the same activation code, and choose **Link it**. Leave the other fields as they are.
 5. Wait until `Hub Link` has logged on at your STS console. Then type `/*1S` there and press Enter.
 6. The hub's operator may have to approve you. **This computer** then shows **linked** and **connected**.
 7. At your STS, type `/TN` to go to the network channel, and say hello.
 
-A link code works once, on one computer. Ask for a new one if you move.
+Did a hub's operator send you a **link code** instead? Paste that one in step 4.
+
+In STS commands, write a station number with two digits: `/07/S` shows who is on station 7.
+
+Either code works on one computer only. Get a new one if you move.
 
 ![Pasting the link code](docs/join.png)
 
