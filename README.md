@@ -1,7 +1,9 @@
 # Open Linking Hub downloads
 
-Links an original STS (Synergy Teleconferencing System) with others over the internet. Works with
-[DIALSTS](https://dialsoft.com/dialsts/), which runs STS on Windows.
+**Do you only want to link your own STS?** You don't need this program. Get
+[DIALSTS](https://dialsoft.com/dialsts/); see [Link your STS](#link-your-sts) below.
+
+This is the hub that the stations link to. One person runs it, on Windows.
 
 **[Download the setup program, version 0.5.1](https://github.com/Dialsoft/dialhub-releases/raw/main/DIALHUB-Setup-0.5.1.exe)**
 | [Manual (PDF)](DIALHUB-Manual.pdf) | [Release notes](RELEASE_NOTES.md)
@@ -14,31 +16,25 @@ SHA-256 of the setup program: `f2251c480e1feece985f1a0c57bf0a98b16e762e73809de72
 
 ## Link your STS
 
-You don't open anything on your router, and nobody can connect to your computer.
+You need DIALSTS only, on Windows 10 or later. You don't open anything on your router.
 
-1. Register at [dialsoft.com/dialsts](https://dialsoft.com/dialsts/): pick your station number, and get your
-   **activation code** and DIALSTS.
-2. Install **DIALSTS** and enter the activation code there. Then turn on the **link port** under **Settings**.
-3. Install the **Open Linking Hub** from the link above. Its control panel opens in your browser. Make your account;
-   it stays on your computer.
-4. Choose **Use the code**, paste the same activation code, and choose **Link it**. Leave the other fields as they are.
-5. Wait until `Hub Link` has logged on at your STS console. Then type `/*1S` there and press Enter.
-6. The hub's operator may have to approve you. **This computer** then shows **linked** and **connected**.
-7. At your STS, type `/TN` to go to the network channel, and say hello.
+1. Register at [dialsoft.com/dialsts](https://dialsoft.com/dialsts/). Pick your station number, and get your **activation
+   code** and DIALSTS. You supply your own copy of STS.
+2. Install DIALSTS and paste the code when it asks for it.
+3. Press **Link to the network**. The window shows whether the link is up. If the network is not open yet, it says so and
+   keeps trying.
+4. In STS, type `/TN` to go to the network channel, and say hello.
 
-Did a hub's operator send you a **link code** instead? Paste that one in step 4.
+Write a station number with two digits in STS commands: `/07/S` shows who is on station 7.
 
-In STS commands, write a station number with two digits: `/07/S` shows who is on station 7.
+Your code works on one computer, and in one program: with DIALSTS linking by itself, don't paste it into the hub program
+too. If you move to another computer, get a new code.
 
-Either code works on one computer only. Get a new one if you move.
+An older system, or a hub operator who sent you a **link code**? See **Join somebody else's hub** in the manual.
 
-![Pasting the link code](docs/join.png)
+## Run the hub
 
-![Linked and connected](docs/linked.png)
-
-## Run a hub yourself
-
-Choose **Open my hub** on the first page. It asks your router to open the port, checks from outside whether others can
+Install the program above and make your account. Then choose **Open my hub** on the first page. It asks your router to open the port, checks from outside whether others can
 reach you, and says what is left to do if they can't. See **Open your hub** in the manual.
 
 ![The hub is open](docs/open.png)
