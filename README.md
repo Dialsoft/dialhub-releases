@@ -3,14 +3,14 @@
 Links an original STS (Synergy Teleconferencing System) with others over the internet. Works with
 [DIALSTS](https://dialsoft.com/dialsts/), which runs STS on Windows.
 
-**[Download the setup program, version 0.4.1](https://github.com/Dialsoft/dialhub-releases/raw/main/DIALHUB-Setup-0.4.1.exe)**
+**[Download the setup program, version 0.5.1](https://github.com/Dialsoft/dialhub-releases/raw/main/DIALHUB-Setup-0.5.1.exe)**
 | [Manual (PDF)](DIALHUB-Manual.pdf) | [Release notes](RELEASE_NOTES.md)
 
 **This is a test version.** It has linked test copies between two computers. Nobody outside the project has reviewed
 its security yet. For Windows 10 and 11, 64-bit. It is not signed, so Windows may ask before it runs: choose
 **More info**, then **Run anyway**.
 
-SHA-256 of the setup program: `03620cea659c916e6b8d957f81aabc118b167d4b4523fd263db57186e949fde8`
+SHA-256 of the setup program: `f2251c480e1feece985f1a0c57bf0a98b16e762e73809de72c23bd2ee142e79f`
 
 ## Link your STS
 
@@ -38,7 +38,10 @@ Either code works on one computer only. Get a new one if you move.
 
 ## Run a hub yourself
 
-See **Systems on other computers** in the manual. You open one port, TCP 7430, on your router.
+Choose **Open my hub** on the first page. It asks your router to open the port, checks from outside whether others can
+reach you, and says what is left to do if they can't. See **Open your hub** in the manual.
+
+![The hub is open](docs/open.png)
 
 ## What is protected
 

@@ -1,5 +1,20 @@
 # Open Linking hub: release notes
 
+## v0.5.1 (2026-12-27) Open my hub
+> One button opens the hub to registered stations and checks that they can reach it.
+
+- New: **Open my hub** on the first page. It opens the hub, lets registered stations in, asks the router to pass
+  port 7430 on (UPnP), and has dialsoft.com look from outside whether others can get through.
+- New: the first page says plainly whether the hub is up and reachable, or what is left to do: the exact port rule for
+  your router, another program in the way, or an internet provider that shares your address.
+- New: the hub keeps its address at dialsoft.com current by itself, after you saved its line there once.
+- New: stations in the hub's own home get through, even if the router doesn't take its own address from inside.
+- Changed: a station asks for the hub's new address after five minutes out of reach. Before, it took fifteen.
+- New: the hub tells dialsoft.com which registered numbers are linked, once an hour. A number that nobody uses for
+  six months goes back there. It sends numbers only, never names of callers or what they say.
+- Closing the hub also takes back the port on the router.
+- Also new: DIALLINK, the part that DIALSTS carries inside to link with one button. Its owner needs no DIALHUB.
+
 ## v0.4.1 (2026-12-27) Registered station numbers
 > People who registered a station number at dialsoft.com join with their activation code.
 
